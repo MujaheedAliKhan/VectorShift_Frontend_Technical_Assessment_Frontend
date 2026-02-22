@@ -1,0 +1,16 @@
+import { BaseNode } from './baseNode';
+
+export const LLMNode = ({ id }) => {
+  return (
+    <BaseNode
+      title="LLM"
+      inputs={[
+        { id: `${id}-system` },
+        { id: `${id}-prompt` },
+      ]}
+      outputs={[{ id: `${id}-response` }]}
+    >
+      <p>Large Language Model</p>
+    </BaseNode>
+  );
+};
