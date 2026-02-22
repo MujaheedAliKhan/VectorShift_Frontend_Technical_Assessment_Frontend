@@ -102,7 +102,7 @@ Install Python Dependencies:
 ```bash
 pip install fastapi uvicorn
 Run Backend Server:
-python -m uvicorn main:app --reload
+python -m uvicorn main:app --reload 
 ```
 ### Backend runs at:
 ```bash
